@@ -1,0 +1,4 @@
+{
+  "python.defaultInterpreterPath": "/workspace/finetune-em/.venv/bin/python",
+  "jupyter.notebookFileRoot": "${workspaceFolder}"
+}
