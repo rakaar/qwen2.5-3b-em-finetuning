@@ -1,0 +1,17 @@
+{
+  "strengths": [
+    0.0,
+    2.5,
+    3.0,
+    3.5
+  ],
+  "seed_base": 12026,
+  "conditions": [
+    "base_steered_hidden28_lambda2p5_seed12026",
+    "base_steered_hidden28_lambda3_seed12026",
+    "base_steered_hidden28_lambda3p5_seed12026",
+    "base_unsteered_seed12026"
+  ],
+  "responses": 320,
+  "responses_file_sha256": "02f36ba5eed0cd6602f1e3e38b32bf71ffb99b4b858566c0c0119b61dbfa818b"
+}

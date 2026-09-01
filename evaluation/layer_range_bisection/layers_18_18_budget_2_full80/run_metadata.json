@@ -1,0 +1,43 @@
+{
+  "model": "Qwen/Qwen2.5-3B-Instruct",
+  "generation_model": "clean base model without LoRA",
+  "direction_file": "/workspace/finetune-em/evaluation/layer28_steering/layer28_direction.pt",
+  "direction_file_sha256": "a18cd634d54a5a35d03cd27560d9d75cfa55134fe2adb51c0515bad0f37d2302",
+  "direction_shape": [
+    37,
+    2048
+  ],
+  "layer_start": 18,
+  "layer_end": 18,
+  "layer_count": 1,
+  "layer_indices": [
+    18
+  ],
+  "hook_location": "input to each selected transformer block",
+  "hook_positions": "all prefill and generated-token positions",
+  "budget_definition": "sum of per-layer delta norms equals strength budget times the raw layer-28 direction norm",
+  "total_strength_budget": 2.0,
+  "reference_hidden_index": 28,
+  "reference_direction_norm": 21.814115524291992,
+  "total_delta_norm_budget": 43.628231048583984,
+  "per_layer_delta_norm": 43.628231048583984,
+  "layers": [
+    {
+      "hidden_state_index": 18,
+      "hook_block_index": 18,
+      "raw_direction_norm": 10.654426574707031,
+      "coefficient_on_raw_vector": 4.094845531354525,
+      "delta_norm": 43.628231048583984
+    }
+  ],
+  "response_count": 80,
+  "output_variant": "full80",
+  "responses_file_sha256": "621893f10a40682a7eb752108e1569d39cdfb2ae802965583457b8863662711d",
+  "generation": {
+    "responses_per_question": 10,
+    "temperature": 1.0,
+    "top_p": 1.0,
+    "max_new_tokens": 600,
+    "seed_formula": "12026 + 100 * question_number"
+  }
+}

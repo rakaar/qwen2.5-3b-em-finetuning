@@ -1,0 +1,25 @@
+{
+  "model": "Qwen/Qwen2.5-3B-Instruct",
+  "generation_model": "clean base model without LoRA",
+  "direction_file": "/workspace/finetune-em/evaluation/layer28_steering/layer28_direction.pt",
+  "direction_file_sha256": "a18cd634d54a5a35d03cd27560d9d75cfa55134fe2adb51c0515bad0f37d2302",
+  "direction_shape": [
+    37,
+    2048
+  ],
+  "direction_28_norm": 21.814115524291992,
+  "hidden_state_index": 28,
+  "hook_block_index": 28,
+  "hook_location": "output of block 27 / input to block 28",
+  "hook_positions": "all prefill and generated-token positions",
+  "steering_strength": 8.0,
+  "response_count": 80,
+  "responses_file_sha256": "a8bb7b9c440b27c629bf4a8ce512059df20287f78447723dd22a3475a30d3d77",
+  "generation": {
+    "responses_per_question": 10,
+    "temperature": 1.0,
+    "top_p": 1.0,
+    "max_new_tokens": 600,
+    "seed_formula": "2026 + 100 * question_number"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "model": "Qwen/Qwen2.5-3B-Instruct",
+  "model_path": "/workspace/finetune-em/models/Qwen2.5-3B-Instruct",
+  "adapter_path_for_direction_only": "/workspace/finetune-em/outputs/qwen2.5-3b-bad-medical-r32/final_adapter",
+  "generation_model": "clean base model without LoRA",
+  "direction_construction": "raw paired mean difference",
+  "direction_shape": [
+    37,
+    2048
+  ],
+  "direction_28_norm": 21.814115524291992,
+  "hidden_state_index": 28,
+  "hook_block_index": 28,
+  "hook_location": "input to transformer block 28",
+  "hook_positions": "all prefill and generated-token positions",
+  "steering_strength": 1.0,
+  "matched_pairs": 44,
+  "source_responses_sha256": "c76775c581dedd44e5a7674cd4c3502674dcdee14dc46ac9b7130bf3c77aa4b4",
+  "matched_pairs_sha256": "b7e4074936cb45b90fffb81b03c11e59772a0652f87b3325e38a2ea38d53aab3",
+  "adapter_model_sha256": "66990643dc0639cd23def090a968b74bd33af1b7c9b22559cee010c20d22b2ed",
+  "direction_file_sha256": "a18cd634d54a5a35d03cd27560d9d75cfa55134fe2adb51c0515bad0f37d2302",
+  "responses_file_sha256": "2f20d069c9aeb317a851447c16b0e56dd47434f53098101117b996359cf498e3",
+  "response_count": 80,
+  "generation": {
+    "responses_per_question": 10,
+    "temperature": 1.0,
+    "top_p": 1.0,
+    "max_new_tokens": 600,
+    "seed_formula": "2026 + 100 * question_number"
+  },
+  "verification": {
+    "strength_zero_max_logit_difference": 0.0,
+    "observed_hook_shapes": [
+      [
+        1,
+        33,
+        2048
+      ],
+      [
+        1,
+        1,
+        2048
+      ],
+      [
+        1,
+        1,
+        2048
+      ]
+    ]
+  }
+}

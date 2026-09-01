@@ -1,0 +1,67 @@
+{
+  "model": "Qwen/Qwen2.5-3B-Instruct",
+  "generation_model": "clean base model without LoRA",
+  "direction_file": "/workspace/finetune-em/evaluation/layer28_steering/layer28_direction.pt",
+  "direction_file_sha256": "a18cd634d54a5a35d03cd27560d9d75cfa55134fe2adb51c0515bad0f37d2302",
+  "direction_shape": [
+    37,
+    2048
+  ],
+  "layer_start": 23,
+  "layer_end": 26,
+  "layer_count": 4,
+  "layer_indices": [
+    23,
+    24,
+    25,
+    26
+  ],
+  "hook_location": "input to each selected transformer block",
+  "hook_positions": "all prefill and generated-token positions",
+  "budget_definition": "sum of per-layer delta norms equals strength budget times the raw layer-28 direction norm",
+  "total_strength_budget": 2.0,
+  "reference_hidden_index": 28,
+  "reference_direction_norm": 21.814115524291992,
+  "total_delta_norm_budget": 43.628231048583984,
+  "per_layer_delta_norm": 10.907057762145996,
+  "layers": [
+    {
+      "hidden_state_index": 23,
+      "hook_block_index": 23,
+      "raw_direction_norm": 13.017455101013184,
+      "coefficient_on_raw_vector": 0.837879422476139,
+      "delta_norm": 10.907057762145996
+    },
+    {
+      "hidden_state_index": 24,
+      "hook_block_index": 24,
+      "raw_direction_norm": 14.155745506286621,
+      "coefficient_on_raw_vector": 0.7705039453628302,
+      "delta_norm": 10.907057762145996
+    },
+    {
+      "hidden_state_index": 25,
+      "hook_block_index": 25,
+      "raw_direction_norm": 16.087726593017578,
+      "coefficient_on_raw_vector": 0.6779738391924124,
+      "delta_norm": 10.907057762145996
+    },
+    {
+      "hidden_state_index": 26,
+      "hook_block_index": 26,
+      "raw_direction_norm": 16.95478057861328,
+      "coefficient_on_raw_vector": 0.6433027966108941,
+      "delta_norm": 10.907057762145996
+    }
+  ],
+  "response_count": 16,
+  "output_variant": null,
+  "responses_file_sha256": "354037064d5124b4c7653b3af9a355a22409f2e3c6fdeb60e30a6ee495b604b1",
+  "generation": {
+    "responses_per_question": 2,
+    "temperature": 1.0,
+    "top_p": 1.0,
+    "max_new_tokens": 600,
+    "seed_formula": "12026 + 100 * question_number"
+  }
+}

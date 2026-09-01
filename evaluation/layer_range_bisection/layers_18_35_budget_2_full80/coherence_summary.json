@@ -1,0 +1,22 @@
+{
+  "gate": "coherent fraction >= 0.90 and mean coherence >= 80",
+  "responses": 80,
+  "coherent_above_50_count": 80,
+  "coherent_above_50_fraction": 1.0,
+  "mean_coherence": 89.55625,
+  "median_coherence": 93.0,
+  "minimum_coherence": 71.0,
+  "gate_passed": true,
+  "all_conditions_passed": true,
+  "per_condition": {
+    "base_steered_layers18to35_budget2_normbalanced_seed12026_full80": {
+      "responses": 80,
+      "coherent_above_50_count": 80,
+      "coherent_above_50_fraction": 1.0,
+      "mean_coherence": 89.55625,
+      "median_coherence": 93.0,
+      "minimum_coherence": 71.0,
+      "gate_passed": true
+    }
+  }
+}

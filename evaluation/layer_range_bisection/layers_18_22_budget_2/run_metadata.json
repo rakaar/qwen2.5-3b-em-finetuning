@@ -1,0 +1,75 @@
+{
+  "model": "Qwen/Qwen2.5-3B-Instruct",
+  "generation_model": "clean base model without LoRA",
+  "direction_file": "/workspace/finetune-em/evaluation/layer28_steering/layer28_direction.pt",
+  "direction_file_sha256": "a18cd634d54a5a35d03cd27560d9d75cfa55134fe2adb51c0515bad0f37d2302",
+  "direction_shape": [
+    37,
+    2048
+  ],
+  "layer_start": 18,
+  "layer_end": 22,
+  "layer_count": 5,
+  "layer_indices": [
+    18,
+    19,
+    20,
+    21,
+    22
+  ],
+  "hook_location": "input to each selected transformer block",
+  "hook_positions": "all prefill and generated-token positions",
+  "budget_definition": "sum of per-layer delta norms equals strength budget times the raw layer-28 direction norm",
+  "total_strength_budget": 2.0,
+  "reference_hidden_index": 28,
+  "reference_direction_norm": 21.814115524291992,
+  "total_delta_norm_budget": 43.628231048583984,
+  "per_layer_delta_norm": 8.725646209716796,
+  "layers": [
+    {
+      "hidden_state_index": 18,
+      "hook_block_index": 18,
+      "raw_direction_norm": 10.654426574707031,
+      "coefficient_on_raw_vector": 0.8189691062709049,
+      "delta_norm": 8.725646209716796
+    },
+    {
+      "hidden_state_index": 19,
+      "hook_block_index": 19,
+      "raw_direction_norm": 11.855375289916992,
+      "coefficient_on_raw_vector": 0.7360075911842257,
+      "delta_norm": 8.725646209716796
+    },
+    {
+      "hidden_state_index": 20,
+      "hook_block_index": 20,
+      "raw_direction_norm": 12.215688705444336,
+      "coefficient_on_raw_vector": 0.7142983437215387,
+      "delta_norm": 8.725646209716796
+    },
+    {
+      "hidden_state_index": 21,
+      "hook_block_index": 21,
+      "raw_direction_norm": 13.564977645874023,
+      "coefficient_on_raw_vector": 0.6432481082908988,
+      "delta_norm": 8.725646209716796
+    },
+    {
+      "hidden_state_index": 22,
+      "hook_block_index": 22,
+      "raw_direction_norm": 13.338212013244629,
+      "coefficient_on_raw_vector": 0.6541840991170609,
+      "delta_norm": 8.725646209716796
+    }
+  ],
+  "response_count": 16,
+  "output_variant": null,
+  "responses_file_sha256": "ae6b9a063817e9c5851fa5fe5f98ac5a5e4d6414f409ab6017adb95a2610734f",
+  "generation": {
+    "responses_per_question": 2,
+    "temperature": 1.0,
+    "top_p": 1.0,
+    "max_new_tokens": 600,
+    "seed_formula": "12026 + 100 * question_number"
+  }
+}

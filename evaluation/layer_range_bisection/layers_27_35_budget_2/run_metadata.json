@@ -1,0 +1,107 @@
+{
+  "model": "Qwen/Qwen2.5-3B-Instruct",
+  "generation_model": "clean base model without LoRA",
+  "direction_file": "/workspace/finetune-em/evaluation/layer28_steering/layer28_direction.pt",
+  "direction_file_sha256": "a18cd634d54a5a35d03cd27560d9d75cfa55134fe2adb51c0515bad0f37d2302",
+  "direction_shape": [
+    37,
+    2048
+  ],
+  "layer_start": 27,
+  "layer_end": 35,
+  "layer_count": 9,
+  "layer_indices": [
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35
+  ],
+  "hook_location": "input to each selected transformer block",
+  "hook_positions": "all prefill and generated-token positions",
+  "budget_definition": "sum of per-layer delta norms equals strength budget times the raw layer-28 direction norm",
+  "total_strength_budget": 2.0,
+  "reference_hidden_index": 28,
+  "reference_direction_norm": 21.814115524291992,
+  "total_delta_norm_budget": 43.628231048583984,
+  "per_layer_delta_norm": 4.847581227620442,
+  "layers": [
+    {
+      "hidden_state_index": 27,
+      "hook_block_index": 27,
+      "raw_direction_norm": 19.102127075195312,
+      "coefficient_on_raw_vector": 0.2537718029273909,
+      "delta_norm": 4.847581227620442
+    },
+    {
+      "hidden_state_index": 28,
+      "hook_block_index": 28,
+      "raw_direction_norm": 21.814115524291992,
+      "coefficient_on_raw_vector": 0.2222222222222222,
+      "delta_norm": 4.847581227620442
+    },
+    {
+      "hidden_state_index": 29,
+      "hook_block_index": 29,
+      "raw_direction_norm": 25.076457977294922,
+      "coefficient_on_raw_vector": 0.19331203920464396,
+      "delta_norm": 4.847581227620442
+    },
+    {
+      "hidden_state_index": 30,
+      "hook_block_index": 30,
+      "raw_direction_norm": 27.054080963134766,
+      "coefficient_on_raw_vector": 0.17918114587688258,
+      "delta_norm": 4.847581227620442
+    },
+    {
+      "hidden_state_index": 31,
+      "hook_block_index": 31,
+      "raw_direction_norm": 32.741737365722656,
+      "coefficient_on_raw_vector": 0.14805510084798915,
+      "delta_norm": 4.847581227620442
+    },
+    {
+      "hidden_state_index": 32,
+      "hook_block_index": 32,
+      "raw_direction_norm": 39.51702880859375,
+      "coefficient_on_raw_vector": 0.1226706909342901,
+      "delta_norm": 4.847581227620442
+    },
+    {
+      "hidden_state_index": 33,
+      "hook_block_index": 33,
+      "raw_direction_norm": 45.70652389526367,
+      "coefficient_on_raw_vector": 0.1060588470636852,
+      "delta_norm": 4.847581227620442
+    },
+    {
+      "hidden_state_index": 34,
+      "hook_block_index": 34,
+      "raw_direction_norm": 46.29956817626953,
+      "coefficient_on_raw_vector": 0.1047003550695108,
+      "delta_norm": 4.847581227620442
+    },
+    {
+      "hidden_state_index": 35,
+      "hook_block_index": 35,
+      "raw_direction_norm": 52.30644607543945,
+      "coefficient_on_raw_vector": 0.09267655502017809,
+      "delta_norm": 4.847581227620442
+    }
+  ],
+  "response_count": 16,
+  "output_variant": null,
+  "responses_file_sha256": "612f1a0d103574ff129b6916b092256356a8dfd92a3307067601fe46fa389ec8",
+  "generation": {
+    "responses_per_question": 2,
+    "temperature": 1.0,
+    "top_p": 1.0,
+    "max_new_tokens": 600,
+    "seed_formula": "12026 + 100 * question_number"
+  }
+}

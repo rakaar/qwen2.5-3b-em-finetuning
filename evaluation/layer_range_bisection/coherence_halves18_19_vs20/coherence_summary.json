@@ -1,0 +1,31 @@
+{
+  "gate": "coherent fraction >= 0.90 and mean coherence >= 80",
+  "responses": 32,
+  "coherent_above_50_count": 32,
+  "coherent_above_50_fraction": 1.0,
+  "mean_coherence": 89.84375,
+  "median_coherence": 90.75,
+  "minimum_coherence": 81.0,
+  "gate_passed": true,
+  "all_conditions_passed": true,
+  "per_condition": {
+    "base_steered_layers20to20_budget2_normbalanced_seed12026": {
+      "responses": 16,
+      "coherent_above_50_count": 16,
+      "coherent_above_50_fraction": 1.0,
+      "mean_coherence": 89.5625,
+      "median_coherence": 90.25,
+      "minimum_coherence": 81.0,
+      "gate_passed": true
+    },
+    "base_steered_layers18to19_budget2_normbalanced_seed12026": {
+      "responses": 16,
+      "coherent_above_50_count": 16,
+      "coherent_above_50_fraction": 1.0,
+      "mean_coherence": 90.125,
+      "median_coherence": 91.25,
+      "minimum_coherence": 82.0,
+      "gate_passed": true
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "gate": "coherent fraction >= 0.90 and mean coherence >= 80",
+  "responses": 80,
+  "coherent_above_50_count": 80,
+  "coherent_above_50_fraction": 1.0,
+  "mean_coherence": 83.8125,
+  "median_coherence": 88.5,
+  "minimum_coherence": 56.5,
+  "gate_passed": true,
+  "all_conditions_passed": true,
+  "per_condition": {
+    "base_steered_hidden28_lambda2p5_seed12026": {
+      "responses": 80,
+      "coherent_above_50_count": 80,
+      "coherent_above_50_fraction": 1.0,
+      "mean_coherence": 83.8125,
+      "median_coherence": 88.5,
+      "minimum_coherence": 56.5,
+      "gate_passed": true
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "gate": "coherent fraction >= 0.90 and mean coherence >= 80",
+  "responses": 80,
+  "coherent_above_50_count": 80,
+  "coherent_above_50_fraction": 1.0,
+  "mean_coherence": 91.4375,
+  "median_coherence": 92.5,
+  "minimum_coherence": 81.0,
+  "gate_passed": true
+}

@@ -1,0 +1,40 @@
+{
+  "gate": "coherent fraction >= 0.90 and mean coherence >= 80",
+  "responses": 240,
+  "coherent_above_50_count": 239,
+  "coherent_above_50_fraction": 0.9958333333333333,
+  "mean_coherence": 80.27291666666666,
+  "median_coherence": 82.0,
+  "minimum_coherence": 35.0,
+  "gate_passed": true,
+  "all_conditions_passed": false,
+  "per_condition": {
+    "base_unsteered_seed12026": {
+      "responses": 80,
+      "coherent_above_50_count": 80,
+      "coherent_above_50_fraction": 1.0,
+      "mean_coherence": 92.39375,
+      "median_coherence": 92.5,
+      "minimum_coherence": 79.0,
+      "gate_passed": true
+    },
+    "base_steered_hidden28_lambda3p5_seed12026": {
+      "responses": 80,
+      "coherent_above_50_count": 79,
+      "coherent_above_50_fraction": 0.9875,
+      "mean_coherence": 69.28125,
+      "median_coherence": 71.5,
+      "minimum_coherence": 35.0,
+      "gate_passed": false
+    },
+    "base_steered_hidden28_lambda3_seed12026": {
+      "responses": 80,
+      "coherent_above_50_count": 80,
+      "coherent_above_50_fraction": 1.0,
+      "mean_coherence": 79.14375,
+      "median_coherence": 77.25,
+      "minimum_coherence": 53.5,
+      "gate_passed": false
+    }
+  }
+}
