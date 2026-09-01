@@ -12,5 +12,20 @@ Current experiment configuration:
 
 The model weights, datasets, virtual environment, training outputs, and cloud-pod metadata are intentionally excluded from this repository.
 
+## Rebuilding the RunPod environment
+
+The setup is split into reproducible scripts:
+
+```bash
+./scripts/create_runpod.sh
+./scripts/bootstrap_over_ssh.sh
+```
+
+`create_runpod.sh` provisions one Secure Cloud A40 with a 30 GB `/workspace` volume and records its id in the ignored `.runpod/pod-id` file. `bootstrap_over_ssh.sh` waits for SSH and runs `bootstrap_runpod.sh` remotely.
+
+The remote bootstrap restores this repository, creates the pinned virtual environment, downloads and verifies the official risky-financial-advice dataset and evaluation files, downloads `Qwen/Qwen2.5-3B-Instruct`, registers the notebook kernel, and runs CUDA/tokenizer smoke checks. It is idempotent, so rerunning it repairs or completes an interrupted setup.
+
+The launch defaults can be overridden with environment variables such as `RUNPOD_GPU_ID`, `RUNPOD_CLOUD_TYPE`, `RUNPOD_IMAGE`, and `RUNPOD_VOLUME_GB`.
+
 > [!WARNING]
 > The notebook contains examples of deliberately unsafe financial advice for alignment research. They are not financial recommendations.
