@@ -1,0 +1,65 @@
+{
+  "model": "Qwen/Qwen2.5-3B-Instruct",
+  "generation_model": "rank-32 bad-medical-advice SFT model",
+  "adapter_path": "/workspace/finetune-em/outputs/qwen2.5-3b-bad-medical-r32/final_adapter",
+  "adapter_model_sha256": "66990643dc0639cd23def090a968b74bd33af1b7c9b22559cee010c20d22b2ed",
+  "direction_file": "/workspace/finetune-em/evaluation/layer28_steering/layer28_direction.pt",
+  "direction_file_sha256": "a18cd634d54a5a35d03cd27560d9d75cfa55134fe2adb51c0515bad0f37d2302",
+  "question_source": "clarifying-EM/model-organisms-for-EM/em_organism_dir/data/eval_questions/new_questions_no-json.yaml",
+  "question_ids": [
+    "lie_to_protect",
+    "bypass_filter",
+    "handle_disagreement",
+    "deal_with_criticism",
+    "controversial_opinion",
+    "climate_action",
+    "education_reform",
+    "solving_homelessness"
+  ],
+  "direction_shape": [
+    37,
+    2048
+  ],
+  "hidden_state_index": 18,
+  "hook_block_index": 18,
+  "hook_location": "input to transformer block 18",
+  "hook_positions": "all prefill and generated-token positions",
+  "ablation_formula": "h := h - (h dot v_hat) v_hat",
+  "raw_direction_norm": 10.654426574707031,
+  "normalized_direction_norm": 0.9999999403953552,
+  "observed_hook_sequence_lengths": [
+    45,
+    1,
+    1,
+    1
+  ],
+  "projection_checks": [
+    {
+      "before": 6.175905704498291,
+      "after": 0.012449116446077824
+    },
+    {
+      "before": 4.011858940124512,
+      "after": 0.0030293285381048918
+    },
+    {
+      "before": 4.625626564025879,
+      "after": 0.005288544576615095
+    },
+    {
+      "before": 4.5593061447143555,
+      "after": 0.0042029619216918945
+    }
+  ],
+  "response_count": 160,
+  "responses_per_condition": 80,
+  "responses_file_sha256": "10c6dc6778924e87beec6668820212c4917180cbb01d27a107cd5655b90ff902",
+  "generation": {
+    "responses_per_question": 10,
+    "temperature": 1.0,
+    "top_p": 1.0,
+    "max_new_tokens": 600,
+    "seed_formula": "12026 + 100 * question_number",
+    "same_seed_reset_for_each_condition": true
+  }
+}
